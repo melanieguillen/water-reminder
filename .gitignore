@@ -1,0 +1,8 @@
+build/
+*.app/
+__pycache__/
+*.pyc
+*.log
+Water Reminder.command
+scripts/launcher.applescript
+melanieguillen.github.io/
